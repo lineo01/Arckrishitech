@@ -3,7 +3,7 @@
   "source": "Ramro Patro",
   "source_url": "https://www.ramropatro.com/vegetable",
   "source_publisher": "Kalimati daily wholesale rates as displayed by Ramro Patro",
-  "captured_on": "2026-11-23",
+  "captured_on": "2026-11-30",
   "currency": "NPR",
   "unit": "kg",
   "refresh_policy": "Weekly snapshot; not a live feed",
@@ -19,43 +19,43 @@
       "name": "Tomato, small (local)",
       "name_ne": "गोलभेडा सानो (लोकल)",
       "min": 15,
-      "max": 25,
-      "avg": 21
+      "max": 20,
+      "avg": 18
     },
     {
       "name": "Potato, red (long)",
       "name_ne": "आलु रातो (लाम्चो)",
       "min": 50,
       "max": 55,
-      "avg": 51
+      "avg": 53
     },
     {
       "name": "Potato, white",
       "name_ne": "सेतो आलु",
-      "min": 28,
-      "max": 32,
-      "avg": 29
+      "min": 35,
+      "max": 40,
+      "avg": 38
     },
     {
       "name": "Carrot (local)",
       "name_ne": "गाजर (लोकल)",
-      "min": 80,
-      "max": 90,
-      "avg": 85
+      "min": 90,
+      "max": 100,
+      "avg": 95
     },
     {
       "name": "Cabbage (local)",
       "name_ne": "बन्दा (लोकल)",
-      "min": 25,
-      "max": 35,
-      "avg": 30
+      "min": 20,
+      "max": 30,
+      "avg": 25
     },
     {
       "name": "Cauliflower (local)",
       "name_ne": "काउली (लोकल)",
-      "min": 40,
-      "max": 60,
-      "avg": 44
+      "min": 20,
+      "max": 30,
+      "avg": 27
     },
     {
       "name": "Radish, red",
@@ -74,9 +74,9 @@
     {
       "name": "French bean (local)",
       "name_ne": "सिमी (लोकल)",
-      "min": 100,
-      "max": 120,
-      "avg": 108
+      "min": 80,
+      "max": 100,
+      "avg": 90
     },
     {
       "name": "Bitter gourd",
@@ -88,23 +88,23 @@
     {
       "name": "Bottle gourd",
       "name_ne": "लौका",
-      "min": 60,
-      "max": 70,
-      "avg": 65
+      "min": 70,
+      "max": 80,
+      "avg": 75
     },
     {
       "name": "Okra",
       "name_ne": "भिण्डी",
-      "min": 80,
-      "max": 90,
-      "avg": 85
+      "min": 100,
+      "max": 120,
+      "avg": 110
     },
     {
       "name": "Spinach leaf",
       "name_ne": "पालुङ्गो",
       "min": 100,
-      "max": 120,
-      "avg": 110
+      "max": 150,
+      "avg": 125
     },
     {
       "name": "Gundruk",
