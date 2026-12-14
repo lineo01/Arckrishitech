@@ -3,80 +3,73 @@
   "source": "Ramro Patro",
   "source_url": "https://www.ramropatro.com/vegetable",
   "source_publisher": "Kalimati daily wholesale rates as displayed by Ramro Patro",
-  "captured_on": "2026-12-07",
+  "captured_on": "2026-12-14",
   "currency": "NPR",
   "unit": "kg",
   "refresh_policy": "Weekly snapshot; not a live feed",
   "prices": [
     {
-      "name": "Tomato, big (Nepali)",
-      "name_ne": "गोलभेडा ठूलो (नेपाली)",
-      "min": 60,
-      "max": 70,
-      "avg": 65
-    },
-    {
       "name": "Tomato, small (local)",
       "name_ne": "गोलभेडा सानो (लोकल)",
       "min": 15,
-      "max": 30,
-      "avg": 24
+      "max": 25,
+      "avg": 19
     },
     {
       "name": "Potato, red (long)",
       "name_ne": "आलु रातो (लाम्चो)",
-      "min": 50,
-      "max": 55,
-      "avg": 53
+      "min": 40,
+      "max": 45,
+      "avg": 43
     },
     {
       "name": "Potato, white",
       "name_ne": "सेतो आलु",
-      "min": 32,
-      "max": 35,
-      "avg": 34
+      "min": 30,
+      "max": 36,
+      "avg": 33
     },
     {
       "name": "Carrot (local)",
       "name_ne": "गाजर (लोकल)",
-      "min": 90,
-      "max": 100,
-      "avg": 95
+      "min": 80,
+      "max": 90,
+      "avg": 85
     },
     {
       "name": "Cabbage (local)",
       "name_ne": "बन्दा (लोकल)",
-      "min": 20,
-      "max": 30,
-      "avg": 25
+      "min": 15,
+      "max": 25,
+      "avg": 20
     },
     {
       "name": "Cauliflower (local)",
       "name_ne": "काउली (लोकल)",
-      "min": 30,
-      "max": 40,
-      "avg": 35
+      "min": 45,
+      "max": 55,
+      "avg": 50
     },
     {
       "name": "Radish, red",
       "name_ne": "मूला रातो",
       "min": 20,
       "max": 30,
-      "avg": 25
+      "avg": 24
     },
     {
       "name": "Green peas",
       "name_ne": "हरियो केराउ",
       "min": 120,
-      "max": 130,
-      "avg": 125
+      "max": 250,
+      "avg": 150
     },
     {
       "name": "French bean (local)",
       "name_ne": "सिमी (लोकल)",
       "min": 70,
-      "max": 80,
-      "avg": 75
+      "max": 90,
+      "avg": 80
     },
     {
       "name": "Bitter gourd",
@@ -95,9 +88,9 @@
     {
       "name": "Okra",
       "name_ne": "भिण्डी",
-      "min": 90,
-      "max": 100,
-      "avg": 95
+      "min": 100,
+      "max": 120,
+      "avg": 110
     },
     {
       "name": "Spinach leaf",
